@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    width: 100%;
+    background-color: #f2f2f2;
+    color: #333;
+    text-align: center;
+    padding: 20px 0;
+    margin: 0;
+    font-weight: normal;
+    font-size: 1.5rem;
+}
+
+.boxes-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 80px;
+    margin-bottom: 60px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: #333;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.greeting-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    /* Removing gap to have them attached or close if needed, but image shows slight separation or attached */
+}
+
+input[type="text"] {
+    padding: 10px;
+    border: 1px solid #000;
+    font-size: 1rem;
+    outline: none;
+    width: 200px;
+}
+
+button {
+    padding: 11px 20px;
+    /* Slight adjustment to match input height if bordering */
+    background-color: #ccc;
+    color: black;
+    border: 1px solid #000;
+    /* Matching input border if needed, or none */
+    border-left: none;
+    /* If attached */
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* If we want them detached like standard inputs usually are, we can add gap back */
+.greeting-container {
+    gap: 10px;
+}
+
+button {
+    border: 1px solid #ccc;
+    background-color: #d1d1d1;
+    border-radius: 2px;
+}
+
+input[type="text"] {
+    border: 1px solid #777;
+    border-radius: 2px;
+}
